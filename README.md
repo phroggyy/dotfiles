@@ -13,6 +13,5 @@ Install Homebrew:
 Install Comtrya:
 
 ```sh
-curl -fsSL https://get.comtrya.dev | sh
-sudo cp comtrya-aarch64-apple-darwin /usr/local/bin/comtrya
+curl -fsSL https://comtrya.dev/install.sh | sh
 ```
