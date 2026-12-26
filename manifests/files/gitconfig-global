@@ -1,6 +1,7 @@
 [user]
 	name = Leo Sjöberg
 	email = leo.sjoberg@gmail.com
+	signingkey = /Users/leosjoberg/.ssh/id_ed25519.pub
 [core]
 	quotepath = false
 	excludesfile = /Users/leosjoberg/.dotfiles/gitignore_global
@@ -40,3 +41,11 @@
   path = /Users/leosjoberg/Library/Preferences/netlify/helper/git-config
 [init]
 	defaultBranch = main
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+[tag]
+	gpgsign = true
+[gpg "ssh"]
+	allowedSignersFile = /Users/leosjoberg/.config/git/allowed_signers
