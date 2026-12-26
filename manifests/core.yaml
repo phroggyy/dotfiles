@@ -12,6 +12,9 @@ actions:
       - cfssl
       - coreutils
       - curl
-      - curl-openssl
       - just
       - font-fira-mono-nerd-font
+      - gnupg
+      - pinentry-mac
+      - ykman
+      - 1password-cli

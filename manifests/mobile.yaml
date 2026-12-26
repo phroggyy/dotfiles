@@ -1,0 +1,12 @@
+actions:
+  - action: package.repository
+    name: mobile-dev-inc/tap
+  - action: package.install
+    list:
+      - bundletool
+      - cocoapods
+      - gradle
+      - openjdk@17
+      - xcodegen
+      - android-commandlinetools
+      - mobile-dev-inc/tap/maestro

@@ -1,6 +1,8 @@
 depends:
   - languages
 actions:
+  - action: package.repository
+    name: anthropics/tap
   - action: package.install
     list:
       - yarn
@@ -13,7 +15,11 @@ actions:
       - neovim
       - ripgrep
       - dagger/tap/dagger
+      - direnv
+      - glow
+      - thefuck
+      - openapi-generator
+      - anthropics/tap/ant
   - action: file.link
     from: tmux.conf
     to: {{ user.home_dir }}/.tmux.conf
-  

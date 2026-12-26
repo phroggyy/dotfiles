@@ -6,3 +6,5 @@ actions:
       - node
       - go
       - java
+      - node@22
+      - mise

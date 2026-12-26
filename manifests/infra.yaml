@@ -1,4 +1,7 @@
 actions:
+  - action: package.repository
+    name: spacelift-io/spacelift
   - action: package.install
     list:
       - hashicorp/tap/terraform
+      - spacelift-io/spacelift/spacectl

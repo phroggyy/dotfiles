@@ -5,3 +5,6 @@ actions:
       - doctl
       - eksctl
       - aws-sam-cli
+      - flyctl
+      - cloudflared
+      - descope
