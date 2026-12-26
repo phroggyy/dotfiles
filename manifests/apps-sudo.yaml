@@ -1,0 +1,30 @@
+# These need an admin password, so apply this manifest from a terminal.
+# The App Store apps also need you to be signed in to the App Store.
+actions:
+  - action: package.install
+    list:
+      - mas
+  - action: package.install
+    extra_args:
+      - --cask
+    list:
+      - nordvpn
+      - zwift
+  # Bear
+  - action: command.run
+    command: sh
+    args:
+      - -c
+      - mas list | grep -qw 1091189122 || mas install 1091189122
+  # Moom Classic
+  - action: command.run
+    command: sh
+    args:
+      - -c
+      - mas list | grep -qw 419330170 || mas install 419330170
+  # Xcode
+  - action: command.run
+    command: sh
+    args:
+      - -c
+      - mas list | grep -qw 497799835 || mas install 497799835

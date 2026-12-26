@@ -1,7 +1,26 @@
 actions:
   - action: package.repository
     name: anomalyco/tap
+  # --adopt lets Homebrew take over apps that were installed by hand
   - action: package.install
+    extra_args:
+      - --cask
+      - --adopt
     list:
       - anomalyco/tap/hex
       - orbstack
+      - 1password
+      - claude
+      - dbngin
+      - discord
+      - ghostty
+      - google-chrome
+      - notion
+      - raycast
+      - rex-app
+      - slack
+      - spotify
+      - steam
+      - transmission
+      - tuple
+      - visual-studio-code
