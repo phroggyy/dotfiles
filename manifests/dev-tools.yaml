@@ -20,6 +20,7 @@ actions:
       - thefuck
       - openapi-generator
       - anthropics/tap/ant
+      - claude-code@latest
   - action: file.link
     from: tmux.conf
     to: {{ user.home_dir }}/.tmux.conf

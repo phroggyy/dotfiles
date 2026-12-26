@@ -126,7 +126,7 @@ export PATH="/usr/local/opt/mysql@5.7/bin:$PATH"
 export HELM_EXPERIMENTAL_OCI=1
 
 autoload bashcompinit && bashcompinit
-complete -C '/usr/local/bin/aws_completer' aws
+complete -C '/opt/homebrew/bin/aws_completer' aws
 
 # sekey
 # export SSH_AUTH_SOCK=$HOME/.sekey/ssh-agent.ssh
@@ -145,11 +145,14 @@ export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
 # The next line updates PATH for the Google Cloud SDK.
-if [ -f '/Users/leosjoberg/google-cloud-sdk/path.zsh.inc' ]; then . '/Users/leosjoberg/google-cloud-sdk/path.zsh.inc'; fi
+if [ -f '/opt/homebrew/share/google-cloud-sdk/path.zsh.inc' ]; then . '/opt/homebrew/share/google-cloud-sdk/path.zsh.inc'; fi
 
 # The next line enables shell command completion for gcloud.
-if [ -f '/Users/leosjoberg/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/leosjoberg/google-cloud-sdk/completion.zsh.inc'; fi
+if [ -f '/opt/homebrew/share/google-cloud-sdk/completion.zsh.inc' ]; then . '/opt/homebrew/share/google-cloud-sdk/completion.zsh.inc'; fi
 export PATH="$HOME/.local/bin:$PATH"
+
+# Homebrew installs of Claude Code only update themselves when this is set
+export CLAUDE_CODE_PACKAGE_MANAGER_AUTO_UPDATE=1
 
 # pnpm
 export PNPM_HOME="/Users/leosjoberg/Library/pnpm"

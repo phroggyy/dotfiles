@@ -8,3 +8,4 @@ actions:
       - java
       - node@22
       - mise
+      - bun

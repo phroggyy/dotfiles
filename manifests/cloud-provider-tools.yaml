@@ -1,7 +1,8 @@
 actions:
   - action: package.install
     list:
-      - google-cloud-sdk
+      - gcloud-cli
+      - awscli
       - doctl
       - eksctl
       - aws-sam-cli
