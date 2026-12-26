@@ -13,7 +13,6 @@ actions:
       - claude
       - dbngin
       - discord
-      - ghostty
       - google-chrome
       - notion
       - raycast
