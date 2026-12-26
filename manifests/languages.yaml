@@ -5,7 +5,7 @@ actions:
       - php
       - node
       - go
-      - java
+      - openjdk
       - node@22
       - mise
       - bun

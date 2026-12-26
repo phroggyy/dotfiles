@@ -3,6 +3,8 @@ depends:
 actions:
   - action: package.repository
     name: anthropics/tap
+  - action: package.repository
+    name: dagger/tap
   - action: package.install
     list:
       - yarn

@@ -1,4 +1,6 @@
 actions:
+  - action: package.repository
+    name: mongodb/brew
   - action: package.install
     list:
       - mysql@8.4
